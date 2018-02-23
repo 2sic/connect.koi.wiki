@@ -6,22 +6,18 @@ It is built with all .net CMS-Solutions (or stores etc.) in mind. The current re
 
 ## Installing Connect.Koi on DNN 7 to 9
 
-<details>
-  <summary>
-      ## You can find the latest installable ZIP in
-   </summary>
-
-    the [releases section of this github project](https://github.com/DNN-Connect/connect.koi/releases). Install it as you would any DNN extension.
-
-</details>
-
-## Installing Connect.Koi on DNN 7 to 9
-
 You can find the latest installable ZIP in the [releases section of this github project](https://github.com/DNN-Connect/connect.koi/releases). Install it as you would any DNN extension.
 
 ## Enhance a DNN Skin/Theme with Koi
 
-Any DNN-Skin/Theme can support Koi, even without installing the extension. You only need a **koi.json** configuration file in the skin/theme folder. As this has no side-effects, we urge all skin/theme makers to include the appropriate koi.json. This is what the [sample koi.json](https://github.com/DNN-Connect/connect.koi/blob/master/koi.json) looks like
+Any DNN-Skin/Theme can support Koi, even without installing the extension. You only need a **koi.json** configuration file in the skin/theme folder. As this has no side-effects, we urge all skin/theme makers to include the appropriate koi.json. 
+
+<details>
+  <summary>
+      more...
+   </summary>
+
+This is what the [sample koi.json](https://github.com/DNN-Connect/connect.koi/blob/master/koi.json) looks like
 
 ```json
 {
@@ -36,6 +32,12 @@ Any DNN-Skin/Theme can support Koi, even without installing the extension. You o
 ```
 
 For a list of standardized CSS Framework names, read on...
+
+</details>
+
+
+
+
 
 ## Customizing Look and Styles of a Component in DNN/DotNetNuke 7-9
 
