@@ -50,6 +50,8 @@ You can now use this in your code, like in `switch(Koi.Css) {...}` or `if` state
 <span>Bootstrap3 status is @Koi.If("bs3", "true", "false")</span>
 ```
 
+_Note that you won't use this a lot, because of more helpers - read on._
+
 ### Detecting an Unknown / Undefined Framework
 
 If the skin doesn't publish what it has, then `Koi.Css` will return `unk` for _unknown_. But in most cases, you'll actually have something in mind - so the most common commands will be:
@@ -65,3 +67,53 @@ This will show _unknown_ or _it's known!_ depending on the situation. But there'
 @using Connect.Koi;
 @Koi.IfUnknown("<link rel='stylesheet' href='https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css'>")
 ```
+
+### Manually Coding the a Class Attribute
+
+This manual way is included for those wanting more control - later on I'll show the most efficient way to do the same:
+
+```c#
+@using Connect.Koi;
+@{
+  var isKnown = Koi.Css != Koi.CssFrameworks.Unknown;
+  var mainDivClass = "ga-albums";
+  var innerDivClass = "ga-album sc-element";
+  switch(Koi.Css) {
+    case "bs3":
+      mainDivClass += "row";
+      innerDivClass += "col-xs-6 col-sm-4 col-md-4 col-lg-4";
+      break;
+    case "bs4":
+      mainDivClass += "row4";
+      innerDivClass += "col-xs-6 col-sm-4 col-md-4 col-lg-4";
+      break;
+    default: // unknown or any other one
+      mainDivClass = "row";
+      innerDivClass += "col-xs-6 col-sm-4 col-md-4 col-lg-4";
+  }
+}
+<div class="@mainDivClass")>
+  @foreach (var album in AsDynamic(Data["Default"]))
+  {
+    <div class="@innerDivClass">
+        ...
+    </div>
+  }
+</div>
+```
+
+### Automatically / Quickly Create a Class Attribute
+
+Now here's the probably easiest way to build such a class attribute:
+
+```c#
+<div @Koi.Class("all='ga-albums' bs3,unk='row' bs4='row4'")>
+</div>
+```
+
+This does the same as above, basically containing the rules like:
+
+1. all frameworks get the class _ga-albums_
+1. bootstrap 3 will also get _row_ added
+1. bootstrap 4 will get _row4_ added
+1. in case the framework isn't known, it'll do the same thing as bootstrap 3
