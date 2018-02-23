@@ -4,12 +4,14 @@ Koi is a solution for CMS components to dynamically adjust their output to the C
 
 It is built with all .net CMS-Solutions (or stores etc.) in mind. The current release includes an implementation for DNN 7 to 9, but it can easily ported to any other .net CMS/store, even if it runs on .net core.
 
+## Installing Connect.Koi on DNN 7 to 9
+
 <details>
   <summary>
-      <h2>Installing Connect.Koi on DNN 7 to 9</h2>
+      You can find the latest installable ZIP in
    </summary>
 
-   You can find the latest installable ZIP in the [releases section of this github project](https://github.com/DNN-Connect/connect.koi/releases). Install it as you would any DNN extension.
+    the [releases section of this github project](https://github.com/DNN-Connect/connect.koi/releases). Install it as you would any DNN extension.
 
 </details>
 
