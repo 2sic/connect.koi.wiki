@@ -66,7 +66,13 @@ This will show
 <span>Currently using the bs3 framework</span>
 ```
 
-You can now use this in your code, like in `switch(Koi.Css) {...}` or `if` statements. There are more helpers, like this one:
+You can now use this in your code, like in `switch(Koi.Css) {...}` or `if` statements. 
+</details>
+
+<details>
+  <summary>
+      <strong>Koi.If(...) - choose a value</strong>
+   </summary>
 
 ```c#
 @using Connect.Koi;
@@ -89,7 +95,16 @@ If the skin doesn't publish what it has, then `Koi.Css` will return `unk` for _u
 <span>@(Koi.IsUnknown ? "unknown" : "it's known!")</span>
 ```
 
-This will show _unknown_ or _it's known!_ depending on the situation. But there's more. This syntax is used to explicitly insert something if we have an unknown framework - for example, to include Bootstrap3 if we just don't know what's included:
+This will show _unknown_ or _it's known!_ depending on the situation. But there's more.
+
+</details>
+
+<details>
+  <summary>
+      <strong>Koi.IfUnknown(...) - output if not known</strong>
+   </summary>
+
+This syntax is used to explicitly insert something if we have an unknown framework - for example, to include Bootstrap3 if we just don't know what's included:
 
 ```c#
 @using Connect.Koi;
@@ -98,14 +113,12 @@ This will show _unknown_ or _it's known!_ depending on the situation. But there'
 
 </details>
 
-### Manually Coding the a Class Attribute
-
-This manual way is included for those wanting more control - later on I'll show the most efficient way to do the same.
-
 <details>
   <summary>
-    more...
+      <strong>Manually Coding the a Class Attribute (not recommended)</strong>
    </summary>
+
+This manual way is included for those wanting more control - later on I'll show the most efficient way to do the same.
 
 ```c#
 @using Connect.Koi;
@@ -138,7 +151,10 @@ This manual way is included for those wanting more control - later on I'll show 
 
 </details>
 
-### Koi.Class - quickly create a Class attribute
+<details>
+  <summary>
+      <strong>Koi.Class - quickly create a Class attribute (recommended)</strong>
+   </summary>
 
 Now here's the probably easiest way to build such a class attribute:
 
@@ -153,3 +169,5 @@ This does the same as above, basically containing the rules like:
 1. bootstrap 3 will also get _row_ added
 1. bootstrap 4 will get _row4_ added
 1. in case the framework isn't known, it'll do the same thing as bootstrap 3
+
+</details>
