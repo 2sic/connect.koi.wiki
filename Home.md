@@ -4,16 +4,17 @@ Koi is a solution for CMS components to dynamically adjust their output to the C
 
 It is built with all .net CMS-Solutions (or stores etc.) in mind. The current release includes an implementation for DNN 7 to 9, but it can easily ported to any other .net CMS/store, even if it runs on .net core.
 
-# Using Koi with DNN/DotNetNuke 7 to 9
+## Using Koi with DNN/DotNetNuke 7 to 9
 
 <details>
   <summary>
-      <strong>Installing Connect.Koi on DNN</strong>
+      <strong>Install the Connect.Koi Extension on DNN...</strong>
    </summary>
 
 You can find the latest installable ZIP in the [releases section of this github project](https://github.com/DNN-Connect/connect.koi/releases). Install it as you would any DNN extension.
 
 </details>
+
 
 
 ## Enhance a DNN Skin/Theme with Koi
@@ -45,14 +46,12 @@ For a list of standardized CSS Framework names, read on...
 
 ## Customizing Look and Styles of a Component in DNN/DotNetNuke 7-9
 
-### Koi.Css - get the current CSS framework
-
-In most situations this isn't even necessary, but if you want to know what framework is currently used, just ask for `Koi.Css`. 
-
 <details>
   <summary>
-      more...
+      <strong>Koi.Css - get the current CSS framework</strong>
    </summary>
+
+In most situations this isn't even necessary, but if you want to know what framework is currently used, just ask for `Koi.Css`.
 
 Here's a trivial example in a razor file:
 
@@ -78,11 +77,9 @@ _Note that you won't use this a lot, because of more helpers - read on._
 
 </details>
 
-### Koi.IsUnknown - detect an unknown / undefined framework
-
 <details>
   <summary>
-      details...
+      <strong>Koi.IsUnknown - detect an unknown / undefined framework</strong>
    </summary>
 
 If the skin doesn't publish what it has, then `Koi.Css` will return `unk` for _unknown_. But in most cases, you'll actually have something in mind - so the most common commands will be:
