@@ -4,9 +4,17 @@ Koi is a solution for CMS components to dynamically adjust their output to the C
 
 It is built with all .net CMS-Solutions (or stores etc.) in mind. The current release includes an implementation for DNN 7 to 9, but it can easily ported to any other .net CMS/store, even if it runs on .net core.
 
-## Installing Connect.Koi on DNN 7 to 9
+# Using Koi with DNN/DotNetNuke 7 to 9
+
+<details>
+  <summary>
+      <strong>Installing Connect.Koi on DNN</strong>
+   </summary>
 
 You can find the latest installable ZIP in the [releases section of this github project](https://github.com/DNN-Connect/connect.koi/releases). Install it as you would any DNN extension.
+
+</details>
+
 
 ## Enhance a DNN Skin/Theme with Koi
 
@@ -95,9 +103,11 @@ This will show _unknown_ or _it's known!_ depending on the situation. But there'
 
 ### Manually Coding the a Class Attribute
 
+This manual way is included for those wanting more control - later on I'll show the most efficient way to do the same.
+
 <details>
   <summary>
-This manual way is included for those wanting more control - later on I'll show the most efficient way to do the same...
+    more...
    </summary>
 
 ```c#
