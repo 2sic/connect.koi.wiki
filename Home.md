@@ -8,7 +8,7 @@ It is built with all .net CMS-Solutions (or stores etc.) in mind. The current re
 
 <details>
   <summary>
-      You can find the latest installable ZIP in
+      ## You can find the latest installable ZIP in
    </summary>
 
     the [releases section of this github project](https://github.com/DNN-Connect/connect.koi/releases). Install it as you would any DNN extension.
