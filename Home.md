@@ -44,7 +44,7 @@ For a list of standardized CSS Framework names, read on...
 
 </details>
 
-## Customizing Look and Styles of a Component in DNN/DotNetNuke 7-9
+## Customizing Components 
 
 <details>
   <summary>
