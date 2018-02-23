@@ -43,7 +43,12 @@ This will show
 <span>Currently using the bs3 framework</span>
 ```
 
-You can now use this in your code, like in `switch(Koi.Css) {...}` or `if` statements.
+You can now use this in your code, like in `switch(Koi.Css) {...}` or `if` statements. There are more helpers, like this one:
+
+```c#
+@using Connect.Koi;
+<span>Bootstrap3 status is @Koi.If("bs3", "true", "false")</span>
+```
 
 ### Detecting an Unknown / Undefined Framework
 
@@ -56,7 +61,7 @@ If the skin doesn't publish what it has, then `Koi.Css` will return `unk` for _u
 
 This will show _unknown_ or _it's known!_ depending on the situation. But there's more. This syntax is used to explicitly insert something if we have an unknown framework - for example, to include Bootstrap3 if we just don't know what's included:
 
-```html
+```c#
 @using Connect.Koi;
 @Koi.IfUnknown("<link rel='stylesheet' href='https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css'>")
 ```
