@@ -17,7 +17,7 @@ Any DNN-Skin/Theme can support Koi, even without installing the extension. You o
       more...
    </summary>
 
-This is what the [sample koi.json](https://github.com/DNN-Connect/connect.koi/blob/master/koi.json) looks like
+This is what the sample [koi.json](https://github.com/DNN-Connect/connect.koi/blob/master/koi.json) looks like
 
 ```json
 {
@@ -35,15 +35,18 @@ For a list of standardized CSS Framework names, read on...
 
 </details>
 
-
-
-
-
 ## Customizing Look and Styles of a Component in DNN/DotNetNuke 7-9
 
 ### Determining the current CSS Framework
 
-In most situations this isn't even necessary, but if you want to know what framework is currently used, just ask for `Koi.Css`. Here's a trivial example in a razor file:
+In most situations this isn't even necessary, but if you want to know what framework is currently used, just ask for `Koi.Css`. 
+
+<details>
+  <summary>
+      more...
+   </summary>
+
+Here's a trivial example in a razor file:
 
 ```c#
 @using Connect.Koi;
@@ -64,6 +67,8 @@ You can now use this in your code, like in `switch(Koi.Css) {...}` or `if` state
 ```
 
 _Note that you won't use this a lot, because of more helpers - read on._
+
+</details>
 
 ### Detecting an Unknown / Undefined Framework
 
