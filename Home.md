@@ -37,7 +37,7 @@ For a list of standardized CSS Framework names, read on...
 
 ## Customizing Look and Styles of a Component in DNN/DotNetNuke 7-9
 
-### Determining the current CSS Framework
+### Koi.Css - get the current CSS framework
 
 In most situations this isn't even necessary, but if you want to know what framework is currently used, just ask for `Koi.Css`. 
 
@@ -70,7 +70,12 @@ _Note that you won't use this a lot, because of more helpers - read on._
 
 </details>
 
-### Detecting an Unknown / Undefined Framework
+### Koi.IsUnknown - detect an unknown / undefined framework
+
+<details>
+  <summary>
+      details...
+   </summary>
 
 If the skin doesn't publish what it has, then `Koi.Css` will return `unk` for _unknown_. But in most cases, you'll actually have something in mind - so the most common commands will be:
 
@@ -86,9 +91,14 @@ This will show _unknown_ or _it's known!_ depending on the situation. But there'
 @Koi.IfUnknown("<link rel='stylesheet' href='https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css'>")
 ```
 
+</details>
+
 ### Manually Coding the a Class Attribute
 
-This manual way is included for those wanting more control - later on I'll show the most efficient way to do the same:
+<details>
+  <summary>
+This manual way is included for those wanting more control - later on I'll show the most efficient way to do the same...
+   </summary>
 
 ```c#
 @using Connect.Koi;
@@ -119,7 +129,9 @@ This manual way is included for those wanting more control - later on I'll show 
 </div>
 ```
 
-### Automatically / Quickly Create a Class Attribute
+</details>
+
+### Koi.Class - quickly create a Class attribute
 
 Now here's the probably easiest way to build such a class attribute:
 
