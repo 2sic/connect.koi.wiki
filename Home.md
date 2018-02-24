@@ -26,7 +26,7 @@ Any DNN-Skin/Theme can support Koi, even without installing the extension. You o
       more...
    </summary>
 
-This is what the sample [koi.json](https://github.com/DNN-Connect/connect.koi/blob/master/koi.json) looks like
+This is what the sample [koi.json](https://github.com/DNN-Connect/connect.koi/blob/master/koi.json) for Bootstrap 3:
 
 ```json
 {
@@ -185,15 +185,25 @@ These codes are standardized so that theme-developers use the same keys to ident
 * `uik2` [UI Kit 2](https://getuikit.com/v2/)
 * `unk` reserved to mark things that apply when the framework isn't known
 
-Review the [full list of css framework codes](css-framework-codes) for more css frameworks.
+Review the [full list of css framework codes](css-framework-codes) for more.
 
 ## FAQ
 
 <details>
   <summary>
-      <strong>How to Use Koi if a Framework-Code is missing?</strong>
+      <strong>How to use Koi with private CSS frameworks?</strong>
    </summary>
 
-You can always use a non-standard code. Let's say you have your company internal CSS-Framework called **Bull******. You can just make up a code for it - like _bst_ and use that in your `koi.json` and in your code. But we recommend that you carefully choose your code, because if you use _bs1_ it will eventually clash with **Bootstrap**.
+You can always use your own code. Let's say you have your company internal CSS-Framework called **Bull******. You can just make up a code for it - like _bst_ and use that in your `koi.json` and in your code. But we recommend that you carefully choose your code, because if you use _bs1_ it will eventually clash with **Bootstrap**. As a rule of thumb, the public codes will always be 2-4 characters + version number, so if you something longer you'll be safe.
 
 </details>
+
+<details>
+  <summary>
+      <strong>How to Use Koi if a public framework code is not yet standard?</strong>
+   </summary>
+
+If the public framework has a minimum adoption according to the [rules](css-framework-codes#rules-for-adding-css-frameworks), please post an issue. Otherwise, please make up a code which likely would become the standard and work with that, until it becomes standardized. 
+
+</details>
+

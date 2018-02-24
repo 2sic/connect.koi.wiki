@@ -2,7 +2,7 @@
 
 This is the full list of CSS-Framework codes. Please use only these, because using any "unregistered" codes can lead to unexpected behavior.
 
-_If you need a CSS Framework which is not yet listed here, please suggest it in a new issue - we'll evaluate it according to our [rules to adding css-framework codes](#rules-for-adding-css-frameworks)._
+_If you need a CSS Framework which is not yet listed here, please suggest it in a [new issue](/DNN-Connect/connect.koi/issues/new) - we'll evaluate it according to our [rules to adding css-framework codes](#rules-for-adding-css-frameworks)._
 
 ## CSS Frameworks and their Unique Koi Codes
 
@@ -22,16 +22,6 @@ _If you need a CSS Framework which is not yet listed here, please suggest it in 
 * `uik*` UI Kit future releases
 * `unk` reserved to mark things that apply when the framework isn't known
 
-## CSS Frameworks Regarded as Dead
-
-The following CSS frameworks appear dead and not actively maintained any more, so were explicitly not added to the standard list of CSS frameworks:
-
-* [YAML](http://www.yaml.de/)
-* 1140 Grid
-* 960gs
-* Skelleton
-* YUI
-
 ## Rules for Adding CSS-Frameworks
 
 These are the general rules we use to manage CSS Framework codes:
@@ -43,3 +33,12 @@ These are the general rules we use to manage CSS Framework codes:
     1. or at least a few thousand stars on Github
     1. or at least 100 sites in one of the primary Koi-supported platforms like DNN
 
+## CSS Frameworks Regarded as Dead
+
+The following CSS frameworks appear dead and not actively maintained any more, so were explicitly not added to the standard list of CSS frameworks:
+
+* [YAML](http://www.yaml.de/)
+* 1140 Grid
+* 960gs
+* Skelleton
+* YUI
