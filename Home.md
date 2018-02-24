@@ -194,7 +194,9 @@ Review the [full list of css framework codes](css-framework-codes) for more.
       <strong>How to use Koi with private CSS frameworks?</strong>
    </summary>
 
-You can always use your own code. Let's say you have your company internal CSS-Framework called **Bull******. You can just make up a code for it - like _bst_ and use that in your `koi.json` and in your code. But we recommend that you carefully choose your code, because if you use _bs1_ it will eventually clash with **Bootstrap**. As a rule of thumb, the public codes will always be 2-4 characters + version number, so if you something longer you'll be safe.
+You can always use your own code. Let's say you have your company internal CSS-Framework called **Blast**. You can just make up a code for it - like _blst_ and use that in your `koi.json` and in your code. Prefer longer codes, because others may some day clash with a public code, like _bs1_ would eventually clash with **Bootstrap**.
+
+The public codes will always be 2-3 characters + version number, so use something different and you'll be safe.
 
 </details>
 
