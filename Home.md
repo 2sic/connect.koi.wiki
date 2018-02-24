@@ -194,6 +194,6 @@ Review the [full list of css framework codes](css-framework-codes) for more css 
       <strong>How to Use Koi if a Framework-Code is missing?</strong>
    </summary>
 
-You can always use a non-standard code. Let's say you have your company internal CSS-Framework called **Bull******. You can just make up a code for it - like _bst_ and use that in your `koi.json` and in your code. But we recommend that you carefully choose your code, because if you used _bs1_ it will eventually clash with **Bootstrap**.
+You can always use a non-standard code. Let's say you have your company internal CSS-Framework called **Bull******. You can just make up a code for it - like _bst_ and use that in your `koi.json` and in your code. But we recommend that you carefully choose your code, because if you use _bs1_ it will eventually clash with **Bootstrap**.
 
 </details>
