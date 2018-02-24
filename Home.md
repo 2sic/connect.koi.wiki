@@ -171,3 +171,29 @@ This does the same as above, basically containing the rules like:
 1. in case the framework isn't known, it'll do the same thing as bootstrap 3
 
 </details>
+
+## Standardized CSS Framework Codes
+
+These codes are standardized so that theme-developers use the same keys to identify CSS frameworks. These are the most widespread frameworks as of now:
+
+* `all` reserved to mark things that apply to all frameworks
+* `bs3` [Bootstrap 3](https://getbootstrap.com/docs/3.3/)
+* `bs4` [Bootstrap 4](https://getbootstrap.com/)
+* `fnd6` [Foundation 6](https://foundation.zurb.com/)
+* `mtz1` [Materialize 1](http://materializecss.com/)
+* `smt2` [Semantic UI 2](https://semantic-ui.com/)
+* `uik2` [UI Kit 2](https://getuikit.com/v2/)
+* `unk` reserved to mark things that apply when the framework isn't known
+
+Review the [full list of css framework codes](css-framework-codes) for more css frameworks.
+
+## FAQ
+
+<details>
+  <summary>
+      <strong>How to Use Koi if a Framework-Code is missing?</strong>
+   </summary>
+
+You can always use a non-standard code. Let's say you have your company internal CSS-Framework called **Bull******. You can just make up a code for it - like _bst_ and use that in your `koi.json` and in your code. But we recommend that you carefully choose your code, because if you used _bs1_ it will eventually clash with **Bootstrap**.
+
+</details>
