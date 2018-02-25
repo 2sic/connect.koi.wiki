@@ -16,9 +16,20 @@ Any DNN-Skin/Theme can support Koi - without installing anything. Just add a **k
 }
 ```
 
-Here are pre-built koi.json files for the most common css frameworks (just copy into your theme/skin folder): [Bootstrap 3](koi.json/bs3/koi.json), [Bootstrap 4](koi.json/bs4/koi.json), [Foundation 6](koi.json/fnd6/koi.json), [Materialize 1](koi.json/mtz1/koi.json), [Semantic UI 2](koi.json/smt2/koi.json), [UI Kit 2](koi.json/uik2/koi.json). 
+## Standardized CSS Framework Codes
 
-For a list of other standardized CSS Framework names, read on.
+These codes are standardized so that theme-developers use the same keys to identify CSS frameworks. These are the most widespread frameworks as of now:
+
+* `all` reserved to mark things that apply to all frameworks
+* `bs3` [Bootstrap 3](https://getbootstrap.com/docs/3.3/) - download [koi.json](koi.json/bs3/koi.json)
+* `bs4` [Bootstrap 4](https://getbootstrap.com/) - download [koi.json](koi.json/bs4/koi.json)
+* `fnd6` [Foundation 6](https://foundation.zurb.com/) - download [koi.json](koi.json/fnd6/koi.json)
+* `mtz1` [Materialize 1](http://materializecss.com/) - download [koi.json](koi.json/mtz1/koi.json)
+* `smt2` [Semantic UI 2](https://semantic-ui.com/) - download [koi.json](koi.json/smt2/koi.json)
+* `uik2` [UI Kit 2](https://getuikit.com/v2/) - download [koi.json](koi.json/uik2/koi.json)
+* `unk` reserved to mark things that apply when the framework isn't known
+
+Review the [full list of css framework codes](css-framework-codes) for more.
 
 ## Using Koi with DNN/DotNetNuke 7 to 9
 
@@ -158,21 +169,6 @@ This does the same as above, basically containing the rules like:
 1. in case the framework isn't known, it'll do the same thing as bootstrap 3
 
 </details>
-
-## Standardized CSS Framework Codes
-
-These codes are standardized so that theme-developers use the same keys to identify CSS frameworks. These are the most widespread frameworks as of now:
-
-* `all` reserved to mark things that apply to all frameworks
-* `bs3` [Bootstrap 3](https://getbootstrap.com/docs/3.3/) - download [koi.json](koi.json/bs3/koi.json)
-* `bs4` [Bootstrap 4](https://getbootstrap.com/) - download [koi.json](koi.json/bs4/koi.json)
-* `fnd6` [Foundation 6](https://foundation.zurb.com/) - download [koi.json](koi.json/fnd6/koi.json)
-* `mtz1` [Materialize 1](http://materializecss.com/) - download [koi.json](koi.json/mtz1/koi.json)
-* `smt2` [Semantic UI 2](https://semantic-ui.com/) - download [koi.json](koi.json/smt2/koi.json)
-* `uik2` [UI Kit 2](https://getuikit.com/v2/) - download [koi.json](koi.json/uik2/koi.json)
-* `unk` reserved to mark things that apply when the framework isn't known
-
-Review the [full list of css framework codes](css-framework-codes) for more.
 
 ## FAQ
 
