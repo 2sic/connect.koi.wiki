@@ -4,17 +4,6 @@ Koi is a solution for CMS components to dynamically adjust their output to the C
 
 It is built with all .net CMS-Solutions (or stores etc.) in mind. The current release includes an implementation for DNN 7 to 9, but it can easily ported to any other .net CMS/store, even if it runs on .net core.
 
-## Using Koi with DNN/DotNetNuke 7 to 9
-
-<details>
-  <summary>
-      <strong>Install the Connect.Koi Extension on DNN...</strong>
-   </summary>
-
-You can find the latest installable ZIP in the [releases section of this github project](https://github.com/DNN-Connect/connect.koi/releases). Install it as you would any DNN extension.
-
-</details>
-
 ## Add Koi Configuration to any DNN Skin/Theme
 
 Any DNN-Skin/Theme can support Koi - without installing anything. Just add a **koi.json** configuration file into the skin/theme folder. As this has no side-effects, we urge all skin/theme makers to include the appropriate koi.json. This is a sample **koi.json** for Bootstrap 3:
@@ -30,6 +19,17 @@ Any DNN-Skin/Theme can support Koi - without installing anything. Just add a **k
 Here are pre-built koi.json files for the most common css frameworks (just copy into your theme/skin folder): [Bootstrap 3](koi.json/bs3/koi.json), [Bootstrap 4](koi.json/bs4/koi.json), [Foundation 6](koi.json/fnd6/koi.json), [Materialize 1](koi.json/mtz1/koi.json), [Semantic UI 2](koi.json/smt2/koi.json), [UI Kit 2](koi.json/uik2/koi.json). 
 
 For a list of other standardized CSS Framework names, read on.
+
+## Using Koi with DNN/DotNetNuke 7 to 9
+
+<details>
+  <summary>
+      <strong>Install the Connect.Koi Extension on DNN...</strong>
+   </summary>
+
+You can find the latest installable ZIP in the [releases section of this github project](https://github.com/DNN-Connect/connect.koi/releases). Install it as you would any DNN extension.
+
+</details>
 
 ## Customizing Components
 
