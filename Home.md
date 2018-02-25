@@ -15,11 +15,9 @@ You can find the latest installable ZIP in the [releases section of this github 
 
 </details>
 
-## Enhance a DNN Skin/Theme with Koi Configuration
+## Add Koi Configuration to any DNN Skin/Theme
 
-Any DNN-Skin/Theme can support Koi, even without installing the extension. You only need a **koi.json** configuration file in the skin/theme folder. As this has no side-effects, we urge all skin/theme makers to include the appropriate koi.json.
-
-This is what the sample [koi.json](https://github.com/DNN-Connect/connect.koi/blob/master/koi.json) for Bootstrap 3:
+Any DNN-Skin/Theme can support Koi - without installing anything. Just add a **koi.json** configuration file into the skin/theme folder. As this has no side-effects, we urge all skin/theme makers to include the appropriate koi.json. This is a sample **koi.json** for Bootstrap 3:
 
 ```json
 {
