@@ -7,17 +7,17 @@ _If you need a CSS Framework which is not yet listed here, please suggest it in 
 ## CSS Frameworks and their Unique Koi Codes
 
 * `all` reserved to mark things that apply to all frameworks
-* `bs3` [Bootstrap 3](https://getbootstrap.com/docs/3.3/)
-* `bs4` [Bootstrap 4](https://getbootstrap.com/)
+* `bs3` [Bootstrap 3](https://getbootstrap.com/docs/3.3/) - download [koi.json](koi.json/bs3/koi.json)
+* `bs4` [Bootstrap 4](https://getbootstrap.com/) - download [koi.json](koi.json/bs4/koi.json)
 * `bs*` Bootstrap future releases
-* `fnd6` [Foundation 6](https://foundation.zurb.com/)
+* `fnd6` [Foundation 6](https://foundation.zurb.com/) - download [koi.json](koi.json/fnd6/koi.json)
 * `fnd*` Foundation future releases
 * `fto*` reserved for-testing-only
-* `mtz1` [Materialize 1](http://materializecss.com/)
+* `mtz1` [Materialize 1](http://materializecss.com/) - download [koi.json](koi.json/mtz1/koi.json)
 * `mtz*` Materialize future releases
-* `smt2` [Semantic UI 2](https://semantic-ui.com/)
+* `smt2` [Semantic UI 2](https://semantic-ui.com/) - download [koi.json](koi.json/smt2/koi.json)
 * `smt*` Semantic UI future releases
-* `uik2` [UI Kit 2](https://getuikit.com/v2/)
+* `uik2` [UI Kit 2](https://getuikit.com/v2/) - download [koi.json](koi.json/uik2/koi.json)
 * `uik3` [UI Kit 3](https://getuikit.com/)
 * `uik*` UI Kit future releases
 * `unk` reserved to mark things that apply when the framework isn't known

@@ -164,12 +164,12 @@ This does the same as above, basically containing the rules like:
 These codes are standardized so that theme-developers use the same keys to identify CSS frameworks. These are the most widespread frameworks as of now:
 
 * `all` reserved to mark things that apply to all frameworks
-* `bs3` [Bootstrap 3](https://getbootstrap.com/docs/3.3/)
-* `bs4` [Bootstrap 4](https://getbootstrap.com/)
-* `fnd6` [Foundation 6](https://foundation.zurb.com/)
-* `mtz1` [Materialize 1](http://materializecss.com/)
-* `smt2` [Semantic UI 2](https://semantic-ui.com/)
-* `uik2` [UI Kit 2](https://getuikit.com/v2/)
+* `bs3` [Bootstrap 3](https://getbootstrap.com/docs/3.3/) - download [koi.json](koi.json/bs3/koi.json)
+* `bs4` [Bootstrap 4](https://getbootstrap.com/) - download [koi.json](koi.json/bs4/koi.json)
+* `fnd6` [Foundation 6](https://foundation.zurb.com/) - download [koi.json](koi.json/fnd6/koi.json)
+* `mtz1` [Materialize 1](http://materializecss.com/) - download [koi.json](koi.json/mtz1/koi.json)
+* `smt2` [Semantic UI 2](https://semantic-ui.com/) - download [koi.json](koi.json/smt2/koi.json)
+* `uik2` [UI Kit 2](https://getuikit.com/v2/) - download [koi.json](koi.json/uik2/koi.json)
 * `unk` reserved to mark things that apply when the framework isn't known
 
 Review the [full list of css framework codes](css-framework-codes) for more.
