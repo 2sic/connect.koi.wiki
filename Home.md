@@ -19,32 +19,21 @@ You can find the latest installable ZIP in the [releases section of this github 
 
 Any DNN-Skin/Theme can support Koi, even without installing the extension. You only need a **koi.json** configuration file in the skin/theme folder. As this has no side-effects, we urge all skin/theme makers to include the appropriate koi.json.
 
-<details>
-  <summary>
-      more...
-   </summary>
-
 This is what the sample [koi.json](https://github.com/DNN-Connect/connect.koi/blob/master/koi.json) for Bootstrap 3:
 
 ```json
 {
-    "instructions": {
-        "purpose": "This file is placed in the folder of DNN skins/themes. It tells the Koi system, what the primary CSS framework is for the themes in this folder.",
-        "discoverMore": "https://github.com/DNN-Connect/connect.koi"
-    },
   "default": {
     "cssFramework": "bs3"
   }
 }
 ```
 
-Here are pre-built koi.json files for the most common css frameworks: [bootstrap 3](dnn-koi.json/bs3/koi.json), [bootstrap 4](dnn-koi.json/bs4/koi.json).
+Here are pre-built koi.json files for the most common css frameworks (just copy into your theme/skin folder): [Bootstrap 3](koi.json/bs3/koi.json), [Bootstrap 4](koi.json/bs4/koi.json), [Foundation 6](koi.json/fnd6/koi.json), [Materialize 1](koi.json/mtz1/koi.json), [Semantic UI 2](koi.json/smt2/koi.json), [UI Kit 2](koi.json/uik2/koi.json). 
 
-For a list of standardized CSS Framework names, read on.
+For a list of other standardized CSS Framework names, read on.
 
-</details>
-
-## Customizing Components 
+## Customizing Components
 
 <details>
   <summary>
