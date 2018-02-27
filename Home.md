@@ -1,4 +1,4 @@
-<img src="assets/logos/koi-large.jpg" style="width: 100%">
+<img src="assets/logos/koi-wide-medium.png" style="width: 100%">
 
 # Connect.Koi
 
