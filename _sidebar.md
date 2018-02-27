@@ -1,4 +1,4 @@
-<img src="assets/logos/koi-small.jpg" style="width: 100%">
+<img src="assets/logos/koi-yinyang-250.png" style="width: 100%">
 
 a solution for CMS components to dynamically adjust their output to the CSS framework of the current page
 
